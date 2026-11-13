@@ -1,0 +1,63 @@
+body { margin: 0; background: #F6F5F2; }
+.page-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 16px; flex-wrap: wrap; }
+.page-head h2 { margin: 0; }
+.muted { color: #6b7280; }
+.labels { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+.label-card { border: 1px dashed #bbb; padding: 8px; display: flex; gap: 8px; align-items: center; break-inside: avoid; background: #fff; }
+.label-card img { width: 96px; height: 96px; }
+.label-card .no { font-weight: 700; font-size: 14px; }
+.label-card .epc { font-family: monospace; font-size: 10px; color: #444; word-break: break-all; }
+@media print {
+  .no-print { display: none !important; }
+  body { background: #fff; }
+  .ant-layout, .ant-layout-content { background: #fff !important; padding: 0 !important; margin: 0 !important; }
+}
+.kpi-tile { position: relative; display: flex; flex-direction: column; justify-content: flex-end; min-height: 132px; padding: 16px 18px;
+  border-radius: 12px; color: #fff; overflow: hidden; box-shadow: 0 2px 6px rgba(0,0,0,.08); transition: transform .15s, box-shadow .15s; }
+.kpi-tile:hover { color: #fff; transform: translateY(-2px); box-shadow: 0 6px 16px rgba(0,0,0,.16); }
+.kpi-tile::after { content: ''; position: absolute; right: -28px; top: -28px; width: 110px; height: 110px; border-radius: 50%; background: rgba(255,255,255,.12); }
+.kpi-icon { position: absolute; top: 14px; left: 18px; width: 36px; height: 36px; border-radius: 9px; background: rgba(255,255,255,.2);
+  display: grid; place-items: center; font-size: 18px; }
+.kpi-value { font-size: 30px; font-weight: 700; line-height: 1.1; margin-top: 44px; }
+.kpi-title { font-size: 13px; opacity: .95; }
+.kpi-sub { font-size: 12px; opacity: .8; margin-top: 2px; }
+.donut-center { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); text-align: center; pointer-events: none; }
+.donut-total { font-size: 26px; font-weight: 700; line-height: 1; }
+.chart-legend { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px 18px; margin-top: 8px; font-size: 13px; }
+.chart-legend a { color: inherit; }
+.chart-legend .dot { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-right: 6px; vertical-align: -1px; }
+.kpi-tile { height: 100%; }
+@media (max-width: 576px) {
+  .kpi-tile { min-height: 120px; padding: 14px; }
+  .kpi-icon { left: 14px; top: 12px; }
+  .kpi-value { font-size: 22px; margin-top: 40px; }
+}
+.total-row td { background: #fafafa !important; }
+
+/* ---- Parisampat brand */
+/* green header (the lotus's teal), deepened so white text stays readable (5:1 or better) */
+.app-header { background: linear-gradient(90deg, #0A6466 0%, #0B6B6D 60%, #0B6E70 100%) !important; color: #fff;
+  box-shadow: 0 1px 0 rgba(0,0,0,.12); }
+.app-header .menu-toggle { color: #fff; font-size: 18px; width: 40px; height: 40px; }
+.app-header .menu-toggle:hover { background: rgba(255,255,255,.16) !important; color: #fff !important; }
+/* the lotus has teal petals, so on the green bar it sits on a white pill */
+.app-header .header-logo { background: #fff; border-radius: 999px; padding: 4px 12px 4px 6px; line-height: 0; }
+.app-sider .ant-menu-dark .ant-menu-item-selected { box-shadow: inset 3px 0 0 #F28C28; font-weight: 500; }
+.app-sider .ant-menu-dark .ant-menu-item-divider { margin: 8px 16px; }
+.page-head h2 { color: #1F2A6B; }
+.login-bg { min-height: 100vh; display: grid; place-items: center; padding: 16px;
+  background: radial-gradient(1200px 600px at 10% 0%, rgba(242,140,40,.16), transparent 60%),
+              radial-gradient(900px 600px at 100% 100%, rgba(15,139,141,.16), transparent 60%),
+              linear-gradient(160deg, #FBF7EF 0%, #F3F1FA 100%); }
+.login-card { width: 400px; max-width: 100%; border-radius: 16px; box-shadow: 0 12px 40px rgba(31,42,107,.12); border-top: 4px solid #F28C28; }
+.label-brand { display: flex; align-items: center; gap: 4px; font-size: 9px; font-weight: 600; color: #1F2A6B; margin-bottom: 2px; }
+/* phones and tablets: the menu slides over the page instead of squeezing it, and is hidden when closed */
+.app-sider.ant-layout-sider-zero-width .ant-layout-sider-children { visibility: hidden; }
+@media (max-width: 991px) {
+  .app-sider:not(.ant-layout-sider-zero-width) { position: fixed !important; inset: 0 auto 0 0; height: 100vh; z-index: 1000; overflow: auto; box-shadow: 4px 0 24px rgba(0,0,0,.25); }
+}
+.menu-backdrop { position: fixed; inset: 0; background: rgba(15,20,50,.45); z-index: 999; }
+.app-header .header-bell { color: #fff; font-size: 19px; width: 40px; height: 40px; }
+.app-header .header-bell:hover { background: rgba(255,255,255,.16) !important; color: #fff !important; }
+.unread-row td { background: #F5F7FF; }
+@media (max-width: 575px) { .app-header .header-user-text { display: none; } }

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 200" width="600" height="200" role="img" aria-label="Parisampat (परिसम्पत्) – asset management">
+  <title>Parisampat</title>
+  <rect width="600" height="200" rx="20" fill="#0f1e38"/>
+  <g transform="translate(18 20) scale(1)">
+    <defs><linearGradient id="ringd" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5b9cf0"/><stop offset="1" stop-color="#2fd09a"/></linearGradient></defs>
+    <!-- pari: an open ring, complete but for one gap -->
+    <path d="M137.16 47 A66 66 0 1 1 113 22.84" fill="none" stroke="url(#ringd)" stroke-width="12" stroke-linecap="round"/>
+    <!-- bindu / rising sun in the gap -->
+    <circle cx="126.7" cy="33.3" r="9" fill="#e9a800"/>
+    <!-- sampat: three rising pillars on common ground -->
+    <rect x="45" y="84" width="18" height="30" rx="4" fill="#9cc0f5"/>
+    <rect x="71" y="68" width="18" height="46" rx="4" fill="#d6e4fa"/>
+    <rect x="97" y="52" width="18" height="62" rx="4" fill="#ffffff"/>
+    <line x1="40" y1="122" x2="120" y2="122" stroke="#9cc0f5" stroke-width="6" stroke-linecap="round"/>
+  </g>
+  <text x="196" y="94" font-family="'Avenir Next', Montserrat, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-weight="600" font-size="56" letter-spacing="-0.5" fill="#ffffff">Parisampat</text>
+  <text x="198" y="138" font-family="'Kohinoor Devanagari', 'Noto Sans Devanagari', 'Nirmala UI', Mangal, sans-serif" font-weight="500" font-size="30" fill="#9cc0f5">परिसम्पत्</text>
+  <rect x="198" y="154" width="34" height="3" rx="1.5" fill="#e9a800"/>
+  <text x="242" y="160" font-family="'Avenir Next', Montserrat, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-weight="600" font-size="12.5" letter-spacing="3.5" fill="#a9b4c4">ASSET MANAGEMENT</text>
+</svg>

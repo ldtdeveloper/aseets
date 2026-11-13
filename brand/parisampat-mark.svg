@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="Parisampat">
+  <title>Parisampat</title>
+  <defs>
+    <linearGradient id="ps-rose-saffron" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0" stop-color="#D9455F"/>
+      <stop offset="1" stop-color="#F28C28"/>
+    </linearGradient>
+    <linearGradient id="ps-saffron-gold" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0" stop-color="#F28C28"/>
+      <stop offset="1" stop-color="#E8B023"/>
+    </linearGradient>
+  </defs>
+  <g transform="translate(50 54) scale(0.8) translate(-50 -54)">
+    <path d="M50,86 C37,66 39,36 50,14 C61,36 63,66 50,86 Z" transform="rotate(-62 50 86)" fill="#0F8B8D" fill-opacity="0.95"/>
+    <path d="M50,86 C37,66 39,36 50,14 C61,36 63,66 50,86 Z" transform="rotate(62 50 86)" fill="#0F8B8D" fill-opacity="0.95"/>
+    <path d="M50,86 C37,66 39,36 50,14 C61,36 63,66 50,86 Z" transform="rotate(-31 50 86)" fill="url(#ps-rose-saffron)"/>
+    <path d="M50,86 C37,66 39,36 50,14 C61,36 63,66 50,86 Z" transform="rotate(31 50 86)" fill="url(#ps-rose-saffron)"/>
+    <path d="M50,86 C37,66 39,36 50,14 C61,36 63,66 50,86 Z" fill="url(#ps-saffron-gold)"/>
+    <path d="M18,88 Q50,100 82,88" fill="none" stroke="#1F2A6B" stroke-width="6" stroke-linecap="round"/>
+  </g>
+</svg>
